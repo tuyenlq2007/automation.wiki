@@ -20,4 +20,19 @@ def create_2d_grid(rows, cols, value):
             row.append(value)
         grid.append(row)
         
-`
+#create 2D list
+def create_2d_grid(rows, cols, value):
+    grid = []
+    for r in range(rows):
+        row = []
+        for c in range(cols):
+            row.append(value)
+        grid.append(row)
+    return grid
+
+grid = create_2d_grid(2,3,1)
+
+for row in grid:
+    for col in row:
+        print(col)
+ `
