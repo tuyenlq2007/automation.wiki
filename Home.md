@@ -2,13 +2,14 @@
 `########CYPRESS##################
 I have the same problem with steps above.
 Fortunately, I run cypress.
+'
 I've created script inside package.json:
 {
   "scripts": {
     "test": "cypress open"
   }
 }
-
+'
 New project: mkdir foo
 npm init -y
 npm install --save-dev cypress
@@ -27,6 +28,7 @@ Create test
 npx cypress open
 
 #######example codelab.js#################
+'
 describe("AppTest", () => {
 
     it(`ultraFastTest`, function () {
@@ -70,7 +72,7 @@ describe("AppTest", () => {
     });
 
 });
-
+'
 
 #######PYTHON##################
 cd C:\Users\tuyen.lequang\AppData\Local\Programs\Python\Python39
@@ -85,6 +87,7 @@ cd C:\Users\tuyen.lequang\AppData\Local\Android\Sdk\platform-tools
 adb devices
 get device name
 ###########exsample ApplitoolAppium.py############
+'
 from appium import webdriver
 from applitools.selenium import Eyes
 
