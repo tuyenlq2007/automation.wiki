@@ -88,10 +88,9 @@ adb devices
 get device name
 ###########exsample ApplitoolAppium.py############
 '
+
 from appium import webdriver
 from applitools.selenium import Eyes
-
-
 
 class AppiumTest():
     # Initialize the eyes SDK and set your private API key.
