@@ -26,7 +26,7 @@ def insertsort(arr):
         
 insertsort(arr)
 
-def same(arr):
+def advanced_sort(arr):
     crr=[]
     brr=[]
     key=arr[0]
@@ -42,11 +42,21 @@ def same(arr):
     crr.append(brr)
     return crr
 
-for ar in same(arr):
-    for a in ar:
-        print(a)
         
         
 
+def advanced_sort(lst):
+    out, seen = [], []
+    for x in lst:
+        if x not in seen:
+            arr_x=[]
+            for i in range(0,lst.count(x)):
+                arr_x.append(x)
+            out.append(arr_x)
+            seen.append(x)
+    return out
+
+
+print(advanced_sort([2,1,2,1]))
 
 `
